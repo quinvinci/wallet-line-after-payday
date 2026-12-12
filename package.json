@@ -1,0 +1,11 @@
+{
+  "name": "wallet-line-after-payday",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One honest line from the wallet the day after payday — make.fun bounty entry",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "license": "MIT"
+}
